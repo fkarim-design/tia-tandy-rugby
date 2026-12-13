@@ -19,8 +19,9 @@ versions are maintained, with no links between them:
   `fixtures.html` opens with the league table, copied by hand from
   the standings the owner sends: rows in the order given and columns
   as they carry them, with no position numbers, the T-Birds row
-  marked `class="us"`, the
-  "after …" date line under the heading moved on with each update,
+  marked `class="us"`, the date line under the heading moved on with
+  each update ("after …" a round where that's known, otherwise
+  "as at …" the day the standings were sent),
   any note the standings carry (such as a points deduction) kept in
   the box beneath the table, and the line under that kept true to
   how the standings count points (as sent: four a win, two a draw,
