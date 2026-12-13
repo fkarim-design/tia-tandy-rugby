@@ -50,7 +50,10 @@ award) but never her position: she always plays hooker, so it goes
 without saying. A review written about Tia rather than by her is
 published word for word but framed as a performance review: its hero
 eyebrow reads "Performance Review" instead of "In Her Own Words", and
-its card teaser carries no quotation marks. A fixture the T-Birds concede keeps its row on
+its card teaser carries no quotation marks. A game sent with only a
+highlight reel gets a page headed "Match Highlights": the clip, a
+"Highlights" chip and one factual line, no score until one is sent,
+and a card whose link reads "Watch the highlights". A fixture the T-Birds concede keeps its row on
 `fixtures.html` with "Conceded" in place of the kick-off, is marked
 `"conceded": true` in the homepage list so the Next Match band skips
 it, and gets a card only at the top of `match-reviews.html` (class
